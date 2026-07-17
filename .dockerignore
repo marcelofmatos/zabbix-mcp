@@ -1,0 +1,10 @@
+node_modules
+dist
+.token
+*.log
+.DS_Store
+coverage
+.git
+tests
+docs
+.venv

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.token
+*.log
+.DS_Store
+coverage/
+docs/
